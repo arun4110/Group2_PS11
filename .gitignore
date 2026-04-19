@@ -1,0 +1,12 @@
+__pycache__/ 
+*.pyc 
+venv/ 
+venv_gpu/ 
+.venv/ 
+checkpoints/ 
+outputs/ 
+*.mat 
+*.png 
+*.csv 
+*.log 
+SCA bearing dataset/ 
